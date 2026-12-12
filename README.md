@@ -1,1 +1,14 @@
-IyDlhrDmsrPngrnlsIblj7DvvIjmlrDmuLjmiI8jOe+8iQoK5pS+572uK+aUtumbhuWQkSBINSDlsI/muLjmiI/vvJrngrnlsIbljYfmiJjlipsg4oaSIOiHquWKqOaImOaWl+i/h+WFsyDihpIg6YCa5YWz5byA5a6d566xIOKGkiDmrablsIbnoo7niYfpm4bpvZDngrnlsIblj7Dngrnnga/jgIIKCi0g576O5pyv77ya6Jyh56yU5omL57uY6aOO77yIOCDoibLplIHlrpogLyBTbWlsZXkgU2FucyArIOmYv+mHjOaZruaDoOS9k+WtkOmbhu+8iQotIOmfs+mike+8mldlYkF1ZGlvIOeoi+W6j+WMliBCR00gKyA1IOexu+mfs+aViO+8jOWPs+S4iuinkumdmemfs+mUru+8jOmmluasoeeCueWHu+WQjuWPkeWjsAotIOe6r+mdmeaAge+8mmluZGV4Lmh0bWwgKyBnYW1lLmpzICsgLi9mb250c++8jEdpdEh1YiBQYWdlcyDoh6rliqjpg6jnvbIKCiMjIOeOqeazlQoxLiDkuLvln47oh6rliqjmiJjmlpfvvIzkuIDplK7pooblj5bnsq7ojYkv6YeR5biBCjIuIOeCueWwhuWNh+e6p+OAgeWfjumYsuWNh+e6p+aLiemrmOWFqOWGm+aImOWKmwozLiDov4flhbPlvpflrp3nrrHvvIzmr48gMTAg566x5L+d5bqV5q2m5bCG56KO54mH57uECjQuIOWbvumJtOmbhum9kOS4gOaXjyA0IOWwhueijueJhyDihpIg54K55Lqu5a625peP77yM5YWo5Yab5oiY5YqbICs1JQo1LiAzMCDnp5LlhrDljp/ov5zlvoHpgJ/lsYDvvIzmiZPkuI3ov4fkuIDplK7mjaLpmLXph43mnaUK
+# 冰河点将台（新游戏#9）
+
+放置+收集向 H5 小游戏：点将升战力 → 自动战斗过关 → 通关开宝箱 → 武将碎片集齐点将台点灯。
+
+- 美术：蜡笔手绘风（8 色锁定 / Smiley Sans + 阿里普惠体子集）
+- 音频：WebAudio 程序化 BGM + 5 类音效，右上角静音键，首次点击后发声
+- 纯静态：index.html + game.js + ./fonts，GitHub Pages 自动部署
+
+## 玩法
+1. 主城自动战斗，一键领取粮草/金币
+2. 点将升级、城防升级拉高全军战力
+3. 过关得宝箱，每 10 箱保底武将碎片组
+4. 图鉴集齐一族 4 将碎片 → 点亮家族，全军战力 +5%
+5. 30 秒冰原远征速局，打不过一键换阵重来
